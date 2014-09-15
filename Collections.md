@@ -29,14 +29,14 @@
 
 ### Slides
 
-* https://docs.google.com/presentation/d/1afMLTCpRxhJpurQ97VBHCZkLbR1TEsRnd3yyxuSQ5YY/preview?sle=true
+* React vs. Ember - Alex Matchneer - EmberNYC meetup - Google Slides https://docs.google.com/presentation/d/1afMLTCpRxhJpurQ97VBHCZkLbR1TEsRnd3yyxuSQ5YY/preview?sle=true
 
 ### Videos
 
 * 29 React Lessons https://egghead.io/technologies/react
 * OSCON 2014 – React's Architecture https://www.youtube.com/watch?v=eCf5CquV_Bw [[Slide](https://speakerdeck.com/vjeux/oscon-react-architecture)] [[土豆](http://www.tudou.com/programs/view/KF_vfHfaU6Q/)]
 * Pete Hunt - The Secrets of React's Virtual DOM (FutureJS 2014) https://www.youtube.com/watch?v=-DX3vJiqxm4 [[土豆](http://www.tudou.com/programs/view/c-3WCV5W72M/)] [[百度云](http://pan.baidu.com/s/1o64ujEU)]
-* Christian Johansen - Functional UI Programming [[土豆](http://www.tudou.com/programs/view/qNkiHLqihEo/)]
+* Christian Johansen - Functional UI Programming http://vimeo.com/96639841 [[土豆](http://www.tudou.com/programs/view/qNkiHLqihEo/)]
 * Pete Hunt: React: Rethinking best practices -- JSConf EU 2013 http://www.youtube.com/watch?v=x7cQ3mrcKaY#t=1322 [[Slide](http://www.slideshare.net/floydophone/react-preso-v2)]
 
 ### Audios
