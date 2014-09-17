@@ -31,6 +31,12 @@
 
 * React vs. Ember - Alex Matchneer - EmberNYC meetup - Google Slides https://docs.google.com/presentation/d/1afMLTCpRxhJpurQ97VBHCZkLbR1TEsRnd3yyxuSQ5YY/preview?sle=true
 
+### Testing
+
+* Jest http://facebook.github.io/jest/
+* Building robust web apps with React: Part 3, testing with Jasmine http://maketea.co.uk/2014/05/22/building-robust-web-apps-with-react-part-3.html
+* react-jest-example https://github.com/securingsincity/react-jest-example
+
 ### Videos
 
 * 29 React Lessons https://egghead.io/technologies/react
