@@ -26,6 +26,7 @@
 * React’s diff algorithm http://calendar.perfplanet.com/2013/diff/ [[翻译](http://sfau.lt/b5cHRQ)]
 * Two-Way Data Binding http://n12v.com/2-way-data-binding/?hn
 * Om sweet Om: (high-)functional frontend engineering with ClojureScript and React http://blog.getprismatic.com/om-sweet-om-high-functional-frontend-engineering-with-clojurescript-and-react/
+* React Components reusable components by Khan Academy http://khan.github.io/react-components/
 
 ### Slides
 
