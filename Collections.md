@@ -1,4 +1,4 @@
-This docs is a collections of React.js resources. You may preview it in a webpage at http://react-china.org/collections . And you may follow [react-china@微博](http://weibo.com/p/1005055295090223/weibo) for realtime updates.
+This docs is a collections of React.js resources. You may preview it in a webpage at http://react-china.org/collections . And you may follow [@react-china on 微博](http://weibo.com/p/1005055295090223/weibo) for realtime updates.
 
 ### Articles
 
