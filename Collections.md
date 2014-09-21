@@ -1,4 +1,4 @@
-![](https://github.com/facebook/react/wiki/react-logo-1000-transparent.png)
+This docs is a collections of React.js resources. You may preview it in a webpage at http://react-china.org/collections . And you may follow [react-china@微博](http://weibo.com/p/1005055295090223/weibo) for realtime updates.
 
 ### Articles
 
@@ -27,6 +27,11 @@
 * Two-Way Data Binding http://n12v.com/2-way-data-binding/?hn
 * Om sweet Om: (high-)functional frontend engineering with ClojureScript and React http://blog.getprismatic.com/om-sweet-om-high-functional-frontend-engineering-with-clojurescript-and-react/
 * React Components reusable components by Khan Academy http://khan.github.io/react-components/
+* Improving AngularJS long list rendering performance using ReactJS http://www.mono-software.com/blog/post/Mono/242/Improving-AngularJS-long-list-rendering-performance-using-ReactJS/
+* React.js and How Does It Fit In With Everything Else? http://www.funnyant.com/reactjs-what-is-it
+* Integrating D3.js visualizations in a React app http://nicolashery.com/integrating-d3js-visualizations-in-a-react-app/
+* Getting Started with React.js – Tutorial http://www.syncano.com/getting-started-reactjs-tutorial/
+* React and Flux Interview http://ianobermiller.com/blog/2014/09/15/react-and-flux-interview
 
 ### Slides
 
@@ -45,10 +50,15 @@
 * Pete Hunt - The Secrets of React's Virtual DOM (FutureJS 2014) https://www.youtube.com/watch?v=-DX3vJiqxm4 [[土豆](http://www.tudou.com/programs/view/c-3WCV5W72M/)] [[百度云](http://pan.baidu.com/s/1o64ujEU)]
 * Christian Johansen - Functional UI Programming http://vimeo.com/96639841 [[土豆](http://www.tudou.com/programs/view/qNkiHLqihEo/)]
 * Pete Hunt: React: Rethinking best practices -- JSConf EU 2013 http://www.youtube.com/watch?v=x7cQ3mrcKaY#t=1322 [[Slide](http://www.slideshare.net/floydophone/react-preso-v2)]
+* 'React- RESTful UI Rendering' by Pete Hunt www.youtube.com/watch?v=IVvHPPcl2TM [[土豆](http://www.tudou.com/programs/view/ivImKNig9-k/?bid=03&pid=02&resourceId=56179749_03_0_02)]
+* Refactoring to React www.youtube.com/watch?v=MivXyEtwK24 [[土豆](http://www.tudou.com/programs/view/muWsme1klKY/?bid=03&pid=02&resourceId=56179749_03_0_02)]
+* Mountain West JavaScript 2014 - Be Predictable, Not Correct. by Pete Hunt www.youtube.com/watch?v=h3KksH8gfcQ [[土豆](http://www.tudou.com/programs/view/IYZou6G4MmY/?bid=03&pid=02&resourceId=56179749_03_0_02)]
+* Pete Hunt: High performance functional programming with React and Meteor www.youtube.com/watch?v=qqVbr_LaCIo [[土豆](http://www.tudou.com/programs/view/9TXaYMeFTDA/?bid=03&pid=02&resourceId=56179749_03_0_02)]
 
 ### Audios
 
 * 073 JSJ React with Pete Hunt and Jordan Walke http://javascriptjabber.com/073-jsj-react-with-pete-hunt-and-jordan-walke/ [[百度云](http://pan.baidu.com/s/1nt9e7bj)]
+* CW 004 : Pete Hunt, Software Engineer for Facebook, discussing Facebook's open source js UI framework, React http://codewinds.com/podcast/004.html
 
 ### Projects
 
@@ -57,6 +67,8 @@
 * Valuable — A Data Model for React https://medium.com/@josephsavona/valuable-a-data-model-for-react-1b8868493bf6
 * React Bootstrap http://react-bootstrap.github.io/
 * react-hot-loader https://github.com/gaearon/react-hot-loader
+* Facebook React Starter Kit https://github.com/kriasoft/react-starter-kit
+* scalajs-react: A guilty affair between Scala.js and Facebook's React https://github.com/japgolly/scalajs-react
 
 ### Chinese Translations
 
