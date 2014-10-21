@@ -1,3 +1,11 @@
+这篇文档不再更新
+
+关于讨论请关注: http://react-china.org  
+关于微博更新请关注: http://weibo.com/reactchina  
+关于资源请关注: https://github.com/enaqx/awesome-react  
+
+----
+
 This docs is a collections of React.js resources. You may preview it in a webpage at http://react-china.org/collections . And you may follow [@react-china on 微博](http://weibo.com/p/1005055295090223/weibo) for realtime updates.
 
 ### Articles
